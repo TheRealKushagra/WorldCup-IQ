@@ -32,3 +32,7 @@ Currently under development.
 ## Vision
 
 To build a reliable, data-driven football intelligence platform covering FIFA Men's World Cup history, including the 2026 tournament.
+
+## Project Deadline
+
+Provide with atleast a basic working model by 15th January.
